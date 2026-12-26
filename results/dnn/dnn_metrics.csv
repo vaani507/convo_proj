@@ -1,0 +1,2 @@
+model,architecture,activation,initialization,learning_rate,batch_size,epochs,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,training_seconds,inference_seconds
+NumPy_DNN_Baseline,"[300, 128, 64, 14]",relu,he,0.01,32,50,0.5613425925925926,0.1434536726994859,0.1318605553657374,0.12086937962911268,0.46815622301791343,9.00235449988395,0.002660400001332164

@@ -1,5 +1,4 @@
-
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 env/
@@ -8,6 +7,9 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Raw datasets (download separately)
+data/raw/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -29,19 +31,17 @@ desktop.ini
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.bak
-
-# Generated model files
-*.pkl
+# Trained model binaries
+*.npz
 *.joblib
+*.pkl
 *.h5
 *.pt
 *.pth
 
+# Temporary files
+*.tmp
+*.bak
+
 # Large generated outputs
 outputs/
-
-#data
-data/raw/
