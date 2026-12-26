@@ -1,0 +1,20 @@
+                 precision    recall  f1-score   support
+
+       business       0.00      0.00      0.00         7
+          china       0.00      0.00      0.00         5
+  entertainment       0.00      0.00      0.00        71
+          india       0.62      0.93      0.74       355
+  institutional       0.00      0.00      0.00         4
+  international       0.44      0.64      0.52       212
+learningenglish       0.00      0.00      0.00         3
+     multimedia       0.00      0.00      0.00         1
+           news       0.00      0.00      0.00        49
+       pakistan       0.00      0.00      0.00         8
+        science       0.00      0.00      0.00        61
+         social       0.00      0.00      0.00         6
+      southasia       0.00      0.00      0.00        10
+          sport       0.95      0.28      0.43        72
+
+       accuracy                           0.56       864
+      macro avg       0.14      0.13      0.12       864
+   weighted avg       0.44      0.56      0.47       864
